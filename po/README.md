@@ -1,0 +1,1 @@
+A dedicated agent was created for each language-technology combination, analyzing and summarizing the LLM prompts and keywords for that technology. This folder contains summaries of various technologies in Polish.
